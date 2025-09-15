@@ -1,0 +1,23 @@
+{
+  "name": "webcrawlerhttp",
+  "version": "1.0.0",
+  "description": "just playing around",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HugoIsrael/webcrawlerhttp.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HugoIsrael/webcrawlerhttp/issues"
+  },
+  "homepage": "https://github.com/HugoIsrael/webcrawlerhttp#readme",
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}
